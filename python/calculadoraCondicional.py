@@ -18,9 +18,9 @@ while True:
         print("El resultao de la suma es:",num1+num2)
 
     elif opcion == "2":
-        num1
-        num1
-        num2
-        num2
-        print("El resultado de la resta es:",num1-num2)
+        num1 =
+        num1 =
+        num2 = input 
+        num2 = int
+
         
